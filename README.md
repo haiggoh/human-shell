@@ -109,6 +109,7 @@ Collection is bounded to 256 KiB of source and 256 observed events. It fails clo
 ### Homebrew — recommended
 
 ```zsh
+brew trust --formula haiggoh/tap/human-shell   # once: Homebrew 7+ refuses untrusted taps
 brew install haiggoh/tap/human-shell
 human-shell-install
 source ~/.zshrc
